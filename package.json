@@ -35,7 +35,7 @@
   "license": "MIT",
   "devDependencies": {
     "@actions/core": "^1.9.1",
-    "@actions/github": "^4.0.0",
+    "@actions/github": "^9.1.1",
     "@testing-library/dom": "^8.17.1",
     "@testing-library/jest-dom": "^5.16.5",
     "@uppercod/css-to-object": "^1.1.1",
@@ -43,8 +43,8 @@
     "color-contrast-checker": "^2.1.0",
     "hjson": "^3.2.2",
     "husky": "^8.0.0",
-    "jest": "^29.0.3",
-    "jest-environment-jsdom": "^29.0.3",
+    "jest": "^30.4.1",
+    "jest-environment-jsdom": "^30.4.1",
     "js-yaml": "^4.1.0",
     "lint-staged": "^13.0.3",
     "lodash.snakecase": "^4.1.1",
@@ -52,7 +52,7 @@
     "prettier": "^2.1.2"
   },
   "dependencies": {
-    "axios": "^0.24.0",
+    "axios": "^1.23.0",
     "dotenv": "^8.2.0",
     "emoji-name-map": "^1.2.8",
     "github-username-regex": "^1.0.0",
@@ -61,5 +61,10 @@
   },
   "lint-staged": {
     "*.{js,css,md}": "prettier --write"
+  },
+  "overrides": {
+    "glob@>=9": "^15.0.14",
+    "minimatch@>=7": "^11.0.8",
+    "parse5@>=7": "^8.1.1"
   }
 }
